@@ -1,1 +1,2 @@
 Initial content of branch1
+Updated content in branch1
