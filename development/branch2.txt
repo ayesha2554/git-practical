@@ -1,2 +1,3 @@
 Initial content of branch2
 Updated content in branch2
+New changes in branch2
